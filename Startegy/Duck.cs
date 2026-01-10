@@ -25,20 +25,5 @@ namespace patternWorks.Startegy
         {
             Console.WriteLine("Я обычная утка.");
         }
-
-        public void SetFlyBehavior(IFlyBehaviour fb)
-        {
-            FlyBehavior = fb;
-        }
-
-        public void SetQuackBehavior(IQuackBehaviour qb)
-        {
-            QuackBehavior = qb;
-        }
-
-        public void Swim()
-        {
-            Console.WriteLine("Все утки плавают, даже игрушечные!");
-        }
     }
 }

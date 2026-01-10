@@ -17,3 +17,8 @@ wooden.PerformQuack(); // Не крякает
 wooden.PerformFly(); // Не летает
 Console.WriteLine();
 #endregion
+
+WeatherData weatherData = new WeatherData();
+StatisticsDisplay statisticsDisplay = new StatisticsDisplay(weatherData);
+ConditionDisplay conditionDisplay = new ConditionDisplay(weatherData);
+weatherData.SetData(23.5f, 10f, 13.1f);
