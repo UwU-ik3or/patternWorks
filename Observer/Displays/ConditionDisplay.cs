@@ -23,4 +23,9 @@
     {
         Console.WriteLine($"Текущие условия: {temperature:F1}°C, влажность {humidity:F1}%, давление {pressure:F1}%");
     }
+
+    public void Unsubscribe()
+    {
+        weatherData.unregisterObserver(this);
+    }
 }

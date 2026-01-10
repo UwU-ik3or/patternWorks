@@ -31,4 +31,9 @@
                          $"Макс p = {pressureL.Max():F1}Pa, " +
                          $"Мин p = {pressureL.Min():F1}Pa;");
     }
+
+    public void Unsubscribe()
+    {
+        weatherData.unregisterObserver(this);
+    }
 }
